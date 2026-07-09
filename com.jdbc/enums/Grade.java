@@ -7,7 +7,6 @@ public enum Grade {
     B,
 
     C,
-
     D,
 
     F

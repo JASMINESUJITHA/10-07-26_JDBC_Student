@@ -2,34 +2,24 @@ package com.jdbc.dto;
 
 import java.time.LocalDate;
 
+import com.jdbc.enums.CourseType;
 import com.jdbc.enums.Gender;
+import com.jdbc.enums.Grade;
 
 public class StudentDTO {
 
     private int id;
-
     private String firstName;
-
     private String lastName;
-
     private Gender gender;
-
     private String city;
-
     private String state;
-
     private String mobileNumber;
-
     private String emailId;
-
     private int courseId;
-
     private String courseName;
-
     private LocalDate enrollmentDate;
-
     private CourseType courseType;
-
     private Grade grade;
 
     public StudentDTO() {
@@ -160,5 +150,24 @@ public class StudentDTO {
 
     public void setGrade(Grade grade) {
         this.grade = grade;
+    }
+
+    @Override
+    public String toString() {
+        return "StudentDTO{" +
+                "id=" + id +
+                ", firstName='" + firstName + '\'' +
+                ", lastName='" + lastName + '\'' +
+                ", gender=" + gender +
+                ", city='" + city + '\'' +
+                ", state='" + state + '\'' +
+                ", mobileNumber='" + mobileNumber + '\'' +
+                ", emailId='" + emailId + '\'' +
+                ", courseId=" + courseId +
+                ", courseName='" + courseName + '\'' +
+                ", enrollmentDate=" + enrollmentDate +
+                ", courseType=" + courseType +
+                ", grade=" + grade +
+                '}';
     }
 }

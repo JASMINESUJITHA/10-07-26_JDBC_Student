@@ -5,7 +5,9 @@ import java.util.List;
 import java.util.Scanner;
 
 import com.jdbc.dto.StudentDTO;
+import com.jdbc.enums.CourseType;
 import com.jdbc.enums.Gender;
+import com.jdbc.enums.Grade;
 import com.jdbc.service.StudentService;
 import com.jdbc.service.impl.StudentServiceImpl;
 import com.jdbc.util.InputUtil;

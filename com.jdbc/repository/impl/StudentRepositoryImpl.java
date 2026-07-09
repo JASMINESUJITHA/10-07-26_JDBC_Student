@@ -2,7 +2,9 @@ package com.jdbc.repository.impl;
 
 import com.jdbc.connection.DBConnectionUtil;
 import com.jdbc.dto.StudentDTO;
+import com.jdbc.enums.CourseType;
 import com.jdbc.enums.Gender;
+import com.jdbc.enums.Grade;
 import com.jdbc.repository.StudentRepository;
 
 import java.sql.*;
